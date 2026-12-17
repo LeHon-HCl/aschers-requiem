@@ -6,7 +6,7 @@ Minecraft 1.7.10 · Forge 10.13.4.1614 的核科技主题整合包，以 HBM 的
 
 ## 下载
 
-前往 [Releases](../../releases/latest) 下载 `灰烬余晖-1.7.10-序章体验包-v0.1.0.zip`（完整离线包，含运行所需的 libraries 与 assets，约 315 MB）。
+前往 [Releases](../../releases/latest) 下载 `aschers-requiem-v0.1.0.zip`（完整离线包，含运行所需的 libraries 与 assets，约 315 MB）。
 
 ## 环境要求
 
@@ -16,7 +16,7 @@ Minecraft 1.7.10 · Forge 10.13.4.1614 的核科技主题整合包，以 HBM 的
 
 ## 安装步骤
 
-1. 解压 `灰烬余晖-1.7.10-序章体验包-v0.1.0.zip`，得到 `灰烬余晖-1.7.10-序章体验包/` 文件夹，里面包含 `.minecraft/`（已内置版本「灰烬余晖」、libraries、assets 与全部 mods/config）。
+1. 解压 `aschers-requiem-v0.1.0.zip`，得到 `灰烬余晖-1.7.10-序章体验包/` 文件夹，里面包含 `.minecraft/`（已内置版本「灰烬余晖」、libraries、assets 与全部 mods/config）。
 2. 启动器准备（二选一）：
    - **便携方式（推荐）**：把 PCL2 启动器放到 `灰烬余晖-1.7.10-序章体验包/` 里，与 `.minecraft` 同级。
    - **已有启动器**：把压缩包内 `.minecraft/` 下的 `versions`、`libraries`、`assets` 合并到你启动器的 `.minecraft` 目录（整合包使用独立版本「灰烬余晖」，不会覆盖你的其他版本与存档）。
